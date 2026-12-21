@@ -784,7 +784,7 @@ Przycisk **Moje zgłoszenia** w zakładce Zgłoś otwiera listę zapisaną w baz
 
 *Rys. 18. „Moje zgłoszenia” (Android, zrzuty z testu interfejsu w Robolectric). Zrzut zakładki Zgłoś na rys. 15 jest sprzed dodania przycisku.*
 
-**Wynik testów po tej zmianie:** 61 testów na Androidzie (host) i 61 na iOS (symulator), wszystkie zaliczone. Wyglądu ekranu na iOS jeszcze nie sprawdzono.
+**Wynik testów po tej zmianie:** 61 testów na Androidzie (host) i 61 na iOS (symulator), wszystkie zaliczone. Po połączeniu z migracją bazy (podrozdział 5.3): 62 na Androidzie, wszystkie zaliczone. Wyglądu ekranu na iOS jeszcze nie sprawdzono.
 
 ---
 
